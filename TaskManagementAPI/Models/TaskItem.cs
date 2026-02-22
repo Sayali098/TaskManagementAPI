@@ -8,6 +8,7 @@
         public bool IsCompleted { get; set; } = false;
         public int Priority { get; set; }
         public DateTime? DueDate { get; set; }
+
         public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
         //foreign key
         public int UserId { get; set; }
